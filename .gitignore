@@ -1,0 +1,27 @@
+# Backend
+backend/target/
+backend/.mvn/
+*.class
+backend/src/main/resources/application.properties
+backend/uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
